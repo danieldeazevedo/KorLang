@@ -1,0 +1,19 @@
+# loops.kor - Exemplos de loops
+
+puts "Contagem de 1 a 10:"
+
+let i = 1
+while i <= 10
+    puts i
+    i = i + 1
+end
+
+puts "Números pares:"
+
+let n = 0
+while n <= 20
+    if n % 2 == 0
+        puts n
+    end
+    n = n + 1
+end

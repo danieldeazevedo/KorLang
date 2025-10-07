@@ -1,0 +1,5 @@
+# hello.kor - Hello World em KorLang
+puts "Hello, KorLang!"
+
+let nome = "Programador"
+puts nome
